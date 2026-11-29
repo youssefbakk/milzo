@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>milzo | طالب علم النفس - روابط التواصل</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    :root {
+      --deep-blue: #071324;
+      --navy-card: #0c1b33;
+      --deep-red: #4a0e17;
+      --crimson-accent: #7f1d1d;
+      --burnt-orange: #c2410c;
+      --burnt-orange-bright: #ea580c;
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --border-color: rgba(234, 88, 12, 0.25);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background:
+        radial-gradient(circle at 18% 12%, rgba(127, 29, 29, 0.45) 0%, transparent 48%),
+        radial-gradient(circle at 85% 20%, rgba(194, 65, 12, 0.16) 0%, transparent 42%),
+        linear-gradient(155deg, var(--deep-blue) 0%, #09182e 48%, var(--deep-red) 100%);
+      color: var(--text-primary);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+      text-align: center;
+      padding: 32px 22px;
+      border-radius: 24px;
+      background: rgba(12, 27, 51, 0.45);
+      border: 1px solid rgba(234, 88, 12, 0.2);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(8px);
+    }
+
+    .avatar-wrapper {
+      width: 118px;
+      height: 118px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      padding: 3.5px;
+      background: linear-gradient(135deg, var(--burnt-orange-bright), var(--crimson-accent), #0ea5e9);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.55), 0 0 18px rgba(194, 65, 12, 0.25);
+    }
+
+    .avatar {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    h1 {
+      font-size: 1.65rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+      letter-spacing: 0.3px;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #fdba74;
+      margin-bottom: 6px;
+    }
+
+    p.bio {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      margin-bottom: 26px;
+      line-height: 1.6;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(145deg, rgba(12, 27, 51, 0.92), rgba(38, 11, 18, 0.88));
+      color: var(--text-primary);
+      text-decoration: none;
+      padding: 15px 18px;
+      border-radius: 14px;
+      border: 1px solid var(--border-color);
+      transition: all 0.22s ease;
+      font-weight: 600;
+      font-size: 0.98rem;
+      cursor: pointer;
+      width: 100%;
+      font-family: 'Cairo', sans-serif;
+    }
+
+    .link-card:hover {
+      background: linear-gradient(145deg, rgba(18, 38, 71, 0.96), rgba(74, 14, 23, 0.92));
+      transform: translateY(-2px);
+      border-color: var(--burnt-orange-bright);
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.4), 0 0 12px rgba(194, 65, 12, 0.22);
+    }
+
+    .link-content {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-align: right;
+    }
+
+    .link-card i.icon {
+      font-size: 1.35rem;
+      width: 26px;
+      text-align: center;
+    }
+
+    .phone-sub {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      font-weight: 400;
+      direction: ltr;
+      text-align: right;
+      margin-top: 2px;
+    }
+
+    .instagram i.icon { color: #f43f5e; }
+    .whatsapp i.icon  { color: #22c55e; }
+    .maps i.icon      { color: var(--burnt-orange-bright); }
+    .phone i.icon     { color: #38bdf8; }
+
+    .arrow {
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .link-card:hover .arrow {
+      transform: translateX(-4px);
+      color: var(--burnt-orange-bright);
+    }
+
+    .copy-badge {
+      font-size: 0.78rem;
+      color: #fdba74;
+      background: rgba(194, 65, 12, 0.25);
+      border: 1px solid rgba(234, 88, 12, 0.4);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 28px;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="avatar-wrapper">
+      <img src="./1000088882.jpg" alt="milzo" class="avatar" />
+    </div>
+
+    <h1>ميلزو (milzo)</h1>
+    <div class="subtitle">طالب علم النفس</div>
+    <p class="bio">طالب علم النفس • تحليل السلوك • تطوير الذات</p>
+
+    <div class="links">
+      <!-- إنستغرام -->
+      <a href="https://www.instagram.com/bakyoki" target="_blank" rel="noopener noreferrer" class="link-card instagram">
+        <div class="link-content">
+          <i class="fab fa-instagram icon"></i>
+          <span>حساب إنستغرام</span>
+        </div>
+        <i class="fas fa-chevron-left arrow"></i>
+      </a>
+
+      <!-- واتساب -->
+      <a href="https://wa.me/qr/ZNGI3FVWTGZ6P1" target="_blank" rel="noopener noreferrer" class="link-card whatsapp">
+        <div class="link-content">
+          <i class="fab fa-whatsapp icon"></i>
+          <span>تواصل عبر واتساب</span>
+        </div>
+        <i class="fas fa-chevron-left arrow"></i>
+      </a>
+
+      <!-- الموقع على الخريطة -->
+      <a href="https://maps.app.goo.gl/22YLKE8gD3AYzQQL9" target="_blank" rel="noopener noreferrer" class="link-card maps">
+        <div class="link-content">
+          <i class="fas fa-location-dot icon"></i>
+          <span>الموقع على الخريطة</span>
+        </div>
+        <i class="fas fa-chevron-left arrow"></i>
+      </a>
+
+      <!-- رقم الهاتف مع إمكانية الاتصال أو النسخ -->
+      <a href="tel:0619124321" onclick="copyPhone('0619124321')" class="link-card phone" title="اضغط للاتصال أو نسخ الرقم">
+        <div class="link-content">
+          <i class="fas fa-phone icon"></i>
+          <div>
+            <span>رقم الهاتف</span>
+            <span class="phone-sub">0619124321</span>
+          </div>
+        </div>
+        <span class="copy-badge" id="copyStatus">اتصال / نسخ</span>
+      </a>
+    </div>
+
+    <footer>
+      © 2026 milzo
+    </footer>
+  </div>
+
+  <script>
+    function copyPhone(number) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(number).then(() => {
+          const badge = document.getElementById('copyStatus');
+          if (badge) {
+            badge.textContent = 'تم النسخ ✓';
+            setTimeout(() => {
+              badge.textContent = 'اتصال / نسخ';
+            }, 2000);
+          }
+        }).catch(() => {});
+      }
+    }
+  </script>
+
+</body>
+</html>
